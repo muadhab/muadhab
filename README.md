@@ -1,16 +1,21 @@
-## Hi there 👋
+# 👋 Hi, I’m Mouadh Aboud  
 
-<!--
-**muadhab/muadhab** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Database & Linux Engineer | Oracle DBA | Red Hat Certified**  
 
-Here are some ideas to get you started:
+🚀 6+ years of experience in Telecom & Finance  
+🖥 Specialties: Oracle DBA, Unix/Linux, Performance Tuning, High Availability  
+🏅 Certifications: RHCE, RHCSA, Containers Specialist  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🔧 My Toolbox
+- Oracle DBA (RMAN, AWR, Dataguard)  
+- Linux/Unix Administration  
+- Red Hat Certified Engineer (RHCE)  
+- Bash, Python, Ansible  
+
+## 📊 Featured Projects
+- [Linux Auditing Tool](https://github.com/muadhab/Linux_auditing_Tool) → Automated hardening & audit reports  
+- [SQL Server Infra Audit](https://github.com/muadhab/sqlserver-infra-audit) → Database infra audit toolkit  
+
+## 📫 Connect with me
+- [LinkedIn](https://linkedin.com/in/mouadhaboud)  
+- 📧 mouadh.aboud@gmail.com  
