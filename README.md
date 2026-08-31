@@ -3,17 +3,19 @@
 **Senior Database Engineer | Oracle | PostgreSQL | SQL Server | Linux**
 
 🚀 **8+ years** of experience in database administration, production support, and performance troubleshooting
-🌍 Experience across **multinational, enterprise and customer-facing environments**
-🗄️ Managing and supporting **500+ databases across multiple customer environments**
-⚙️ Focus areas: **Database Performance, High Availability, Backup & Recovery, Incident Management, Linux & Automation**
-🐘 Currently deepening my expertise in **PostgreSQL and the open-source database ecosystem**
+🌍 Experience in **multinational, enterprise and customer-facing environments**
+🗄️ Supporting **500+ databases across 4 customer environments**
+⚙️ Focused on **Database Performance, High Availability, Backup & Recovery, Incident Management, Linux & Automation**
+🐘 Actively deepening my expertise in **PostgreSQL and the open-source database ecosystem**
+
+---
 
 ## 🔧 Technical Toolbox
 
 ### 🗄️ Databases
 
 * **Oracle** — RAC, Data Guard, RMAN, AWR, ASH, SQL Tuning
-* **PostgreSQL** — Administration, Troubleshooting, EXPLAIN / EXPLAIN ANALYZE, SQL Optimization, Backup & Recovery
+* **PostgreSQL** — Administration, Troubleshooting, EXPLAIN, EXPLAIN ANALYZE, SQL Optimization, Backup & Recovery
 * **SQL Server** — Administration, Performance Analysis, High Availability, Troubleshooting
 
 ### 🐧 Linux & Automation
@@ -21,7 +23,7 @@
 * Red Hat Enterprise Linux, SUSE Linux, Ubuntu, Unix
 * Shell / Bash scripting
 * **Ansible & AWX**
-* Infrastructure and database automation
+* Database and infrastructure automation
 
 ### 📊 Monitoring & Troubleshooting
 
@@ -33,6 +35,8 @@
 * Root Cause Analysis (RCA)
 * Production incident management
 
+---
+
 ## 💼 Professional Experience
 
 ### 🏢 Neurones IT — Senior Database Engineer / Senior DBA
@@ -41,17 +45,16 @@
 
 Customer-facing database engineering and production support across **4 client environments and 500+ databases**, working with Oracle, PostgreSQL and SQL Server.
 
-Focus areas include:
-
-* Production database troubleshooting
-* PostgreSQL performance analysis
-* SQL optimization
-* High availability
-* Backup & recovery
+* Production database administration and troubleshooting
+* PostgreSQL performance investigation and SQL optimization
+* Query analysis using EXPLAIN / EXPLAIN ANALYZE
+* Database backup, restore and recovery
+* High availability and production operations
 * Incident and problem management
+* Root Cause Analysis
 * Linux troubleshooting
-* Automation with Ansible, AWX and Shell
-* Cross-team technical investigations and RCA
+* Automation using Ansible, AWX and Shell
+* Collaboration with application, infrastructure and engineering teams
 
 ### 🌍 Ooredoo Tunisia — Oracle Database Administrator
 
@@ -59,43 +62,71 @@ Focus areas include:
 
 Built my foundation as a production DBA within **Ooredoo Group**, an international telecommunications organization.
 
-Worked on critical 24/7 Oracle environments, including:
-
-* Oracle RAC
-* Data Guard
-* AWR / ASH
-* SQL performance tuning
-* Backup & recovery
+* Administration of critical 24/7 Oracle production environments
+* Oracle RAC and Data Guard
+* Performance analysis using AWR and ASH
+* SQL tuning and execution plan analysis
+* Backup, restore and recovery
 * High availability and disaster recovery
 * Production incident troubleshooting
 * Database migrations and upgrades
+* Collaboration with application, infrastructure and operations teams
+
+---
 
 ## 📊 Featured Projects
 
-* 🐧 [Linux Auditing Tool](https://github.com/muadhab/Linux_auditing_Tool)
-  Automated Linux security auditing, hardening checks and report generation.
+### 🐧 Linux Auditing Tool
 
-* 🗄️ [SQL Server Infrastructure Audit](https://github.com/muadhab/sqlserver-infra-audit)
-  Database infrastructure auditing toolkit for SQL Server environments.
+[Linux Auditing Tool](https://github.com/muadhab/Linux_auditing_Tool)
 
-## 🎓 Certifications
+Automated Linux security auditing, hardening checks and report generation.
 
-* Red Hat Certified Engineer (RHCE)
-* Red Hat Certified System Administrator (RHCSA)
-* Red Hat Certified Developer in Cloud-native Applications
-* Red Hat Certified Instructor (RHCI)
-* Oracle Cloud Database Services Professional
-* Oracle Autonomous Database Cloud Professional
-* Oracle Cloud Infrastructure Foundations
+### 🗄️ SQL Server Infrastructure Audit
+
+[SQL Server Infrastructure Audit](https://github.com/muadhab/sqlserver-infra-audit)
+
+Database infrastructure auditing toolkit for SQL Server environments.
+
+---
+
+## 🎓 Certifications & Professional Credentials
+
+### 🗄️ Oracle & Cloud
+
+* **Oracle Cloud Database Services 2025 Certified Professional** — 2025
+* **Oracle Autonomous Database Cloud 2025 Certified Professional** — 2025
+* **Oracle Cloud Infrastructure 2025 Certified Foundations Associate** — 2025
+* **Oracle Data Platform 2025 Certified Foundations Associate** — 2026
+* **Oracle Cloud Infrastructure 2025 Certified AI Foundations Associate** — 2026
+
+### 🐧 Red Hat & Automation
+
+* **Red Hat Certified Engineer (RHCE)** — 2023
+* **Red Hat Certified System Administrator (RHCSA)** — 2023
+* **Red Hat Certified Engineer in Ansible** — 2023
+* **Red Hat Certified Advanced System Administrator in Ansible** — 2023
+* **Red Hat Certified Developer in Cloud-native Applications** — 2023
+* **Red Hat Certified Specialist in Containers** — 2023
+
+### 🏅 Additional Credentials
+
+* **Microsoft AI Skills Fest 2026** — 2026
+* **Red Hat Certified Instructor (RHCI)** — 2023
+
+---
 
 ## 🚀 Currently Exploring
 
-* PostgreSQL internals & advanced administration
+* PostgreSQL internals and advanced administration
 * PostgreSQL High Availability & Replication
-* PostgreSQL Backup, WAL & Point-in-Time Recovery
+* PostgreSQL WAL, Backup & Point-in-Time Recovery
 * PostgreSQL ecosystem and open-source tooling
+* PostgreSQL performance tuning
 * Cloud database platforms
 * Kubernetes & cloud-native database infrastructure
+
+---
 
 ## 📫 Connect with Me
 
@@ -104,4 +135,4 @@ Worked on critical 24/7 Oracle environments, including:
 
 ---
 
-**Database Engineer | Production Support | PostgreSQL | Oracle | Linux | Automation**
+**Senior Database Engineer | PostgreSQL | Oracle | SQL Server | Linux | Automation | Production Support**
