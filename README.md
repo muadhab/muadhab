@@ -2,7 +2,7 @@
 
 **Database & Linux Engineer | Oracle DBA | Red Hat Certified**  
 
-🚀 6+ years of experience in Telecom & Finance  
+🚀 8+ years of experience in Telecom & Finance  
 🖥 Specialties: Oracle DBA, Unix/Linux, Performance Tuning, High Availability  
 🏅 Certifications: RHCE, RHCSA, Containers Specialist  
 
